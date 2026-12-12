@@ -1,5 +1,4 @@
-name: .github/workflows/build-apk.yml
-
+name: .Build Noor-e-Islam APK
 on:
   workflow_dispatch:
   push:
